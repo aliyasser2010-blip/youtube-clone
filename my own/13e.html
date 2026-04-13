@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<body>
+<div class="box">
+ <div class="inbox">ALL INBOXES</div>
+  <div class="cat">
+ 
+   <div><img class="catt" src="/image/cat.jpg" alt=""></div>
+   <div class="text">
+     <div class="first">
+       <div class="c">Chewy Promotions</div>
+       <div class="num">4:58 PM</div>
+     </div>
+     <div class="b">Biggest sales of the year!</div>
+     <div class="q">Hey there! We 're writting to tell you about our...</div>
+   </div>
+
+  </div>
+  <div class="cat">
+ 
+   <div><img class="catt" src="/image/dog.jpg" alt=""></div>
+   <div class="text">
+     <div class="first">
+       <div class="c">Best Buy</div>
+       <div class="num">12:38 PM</div>
+     </div>
+     <div class="b">Your Best Buy eReceipt</div>
+     <div class="q">Thank you for shopping at Best Buy, hereis...</div>
+   </div>
+
+  </div>
+  <div class="cat">
+ 
+   <div><img class="catt" src="/image/cat2.jpg" alt=""></div>
+   <div class="text">
+     <div class="first">
+       <div class="c">Netflix</div>
+       <div class="num">9:00 AM</div>
+     </div>
+     <div class="b">Here's what's coming son to Netflix</div>
+     <div class="q">Brand new movies and shows,old favorites...</div>
+   </div>
+
+  </div>
+
+
+
+
+
+
+
+</div>
+</body>
+<head>
+<style>
+  .num{
+    margin-right: 7px;
+  }
+  .b,.c{
+    font-family: Arial;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  .first{
+flex-direction: row;
+display: flex;
+justify-content: space-between;
+  }
+  .q{
+color: grey;
+  }
+  .text{
+    flex: 1;
+    display: flex;
+flex-direction: column;  }
+  .cat{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+  }
+.inbox{
+  margin-bottom: 20px;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+.catt{
+width: 50px;
+height: 50px;
+object-position: center;
+object-fit: cover;
+border-radius: 40px;
+margin-left: 10px;
+margin-right: 10px;
+
+}
+.box{
+  flex-direction: column;
+  display: flex;
+  background-color: rgb(248, 247, 247);
+  width: 400px;
+  height: 300px;
+  margin-left: 100px;
+  box-shadow:  7px 7px 7px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+</html>

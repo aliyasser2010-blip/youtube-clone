@@ -1,0 +1,39 @@
+.search{
+  padding-top: 10px;
+  padding-bottom: 10px;
+border-style: solid;
+border-color:rgb(200, 200, 200);
+padding-left: 10px;
+font-size: 15px;
+border-radius: 3px;
+width: 150px;
+
+
+}
+.Email{
+margin-top: 10px;
+  display: block;
+border-color:rgb(200, 200, 200);
+border-style: solid;
+  font-size: large;
+  padding-left: 10px;
+width: 320px;
+padding-top: 7px;
+padding-bottom: 7px;
+}
+.Up{
+background-color: cornflowerblue;
+border:none;
+width: 337px;
+padding-bottom: 8px;
+padding-top: 8px;
+color: aliceblue;
+border-radius: 8px;
+margin-top: 5px;
+font-size: 17px;
+font-weight: bolder;
+
+
+}
+
+

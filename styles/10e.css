@@ -1,0 +1,70 @@
+.gride{
+display: grid;
+grid-template-columns:  200px 200px 200px;
+column-gap: 10px;
+
+}
+
+p{
+
+  font-family: Arial;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+.profile{
+  width: 200px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+  margin-right: 15px;
+margin-left: 10px;
+}
+.profile-picture{
+width: 200px;
+height: 200px;
+object-fit: cover;
+margin-bottom: 12px;
+
+}
+
+
+
+.name{
+  font-size: 18px;
+  font-weight: bold;
+  margin-left: 8px;
+  margin-bottom: 5px;
+}
+.mutual-row{
+margin-left: 8px;
+margin-bottom: 10px;
+}
+
+
+
+.mutal-fr{
+  width: 28px;
+  height: 28px;
+  object-fit: cover;
+  border-radius: 40px;
+  margin-left: 4px;
+  vertical-align: middle;
+
+}
+.mutual{
+  vertical-align: middle;
+
+  display: inline-block
+  ;
+color: gray;
+}
+
+.add-friend{
+  margin-bottom: 10px;
+height: 35px;
+width: 120px;
+border-radius: 3px;
+border: none;
+background-color: rgb(61, 127, 226);
+color: white;
+font-size: 16px;
+margin-left: 10px;
+}
